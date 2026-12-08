@@ -44,3 +44,27 @@
 
 /* The Medicine Game trailer link */
 .trailer-cta{margin-top:30px}.trailer-cta .button{gap:14px}.trailer-cta .trailer-note{font-size:.78rem;color:var(--muted);margin:12px 0 0;line-height:1.5}
+
+/* AI Operations */
+.service-grid{grid-template-columns:repeat(4,1fr)}
+.icon-grid:before{content:'';position:absolute;left:0;top:4px;width:44px;height:44px;border:3px solid var(--gold);border-radius:8px}
+.icon-grid:after{content:'';position:absolute;left:14px;top:18px;width:22px;height:22px;background:var(--gold);border-radius:4px;opacity:.55}
+.ai-ops{background:var(--navy);color:#fff;scroll-margin-top:30px}
+.ai-ops .eyebrow{color:var(--gold2)}
+.ai-ops-head{max-width:860px}
+.ai-ops-head h2{font-size:clamp(2rem,3.4vw,3.4rem);line-height:1.12;margin:16px 0 22px;color:#fff}
+.ai-ops-head h2 em{color:var(--gold2)}
+.ai-ops-head p{color:#c3ccd3;font-size:1.05rem;line-height:1.75}
+.ai-ops-video{margin:52px 0 0}
+.ai-ops-video video{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:#0b1a2a;box-shadow:0 30px 70px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.08)}
+.ai-ops-video figcaption{margin-top:14px;font-size:.8rem;color:#8a9aa8;letter-spacing:.02em}
+.ai-ops-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.ai-ops-grid>div,.ai-ops-pillars>div{border-top:1px solid rgba(208,181,131,.45);padding-top:22px}
+.ai-ops-grid .detail-number{color:var(--gold2)}
+.ai-ops h3{color:#fff;margin:10px 0;font-size:1.25rem}
+.ai-ops-grid p,.ai-ops-pillars p{color:#b4c0c9;font-size:.9rem;line-height:1.7}
+.ai-ops-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+.ai-ops-cta{display:flex;justify-content:space-between;align-items:center;gap:30px;margin-top:60px;padding:34px 38px;border:1px solid rgba(208,181,131,.4);border-radius:10px;background:rgba(255,255,255,.03)}
+.ai-ops-cta p{color:#b4c0c9;margin:0;max-width:620px}
+@media(max-width:1100px){.service-grid{grid-template-columns:repeat(2,1fr)}.ai-ops-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:790px){.service-grid,.ai-ops-grid,.ai-ops-pillars{grid-template-columns:1fr}.ai-ops-cta{flex-direction:column;align-items:flex-start}}
